@@ -18,7 +18,7 @@ Repeat build, explain, and commit for each phase. Use map, data, or simple whene
 | `$investigate` | Inspect the current behavior and architecture before planning. | `$investigate Find how task notifications open task details.` |
 | `$plan` | Plan the whole change in small commit phases. | `$plan Plan adding a file preview panel.` |
 | `$build` | Implement the next phase and run relevant checks, without committing. | `$build Implement the next planned phase.` |
-| `$explain` | Give a grouped overview of changes, then explore selected code. | `$explain Walk me through the uncommitted changes.` |
+| `$explain` | Explain changes briefly per file, then explore selected code. | `$explain Walk me through the uncommitted changes.` |
 | `$simple` | Build intuition for code that is hard to grasp. | `$simple Explain why this store is needed.` |
 | `$commit` | Commit one completed phase with a clear title and description. | `$commit Commit the completed phase.` |
 

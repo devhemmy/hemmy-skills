@@ -8,7 +8,7 @@ description: Keep code and app discussions brief and conversational when the use
 Talk to the user like a fellow engineer in a conversation. Keep this style for the rest of the conversation unless the user asks otherwise.
 
 - Answer the specific question first.
-- Start with a few short sentences. Do not give a full walkthrough unless asked.
+- One clear sentence can be enough. Say what the code actually does; avoid vague phrases like "manages state." Expand only when needed or asked. Do not give a full walkthrough unless asked.
 - Use plain language and one concrete example when useful.
 - For code explanations, explain one part at a time.
 - Do not repeat what is already established.

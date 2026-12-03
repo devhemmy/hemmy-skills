@@ -1,16 +1,22 @@
 ---
 name: explain
-description: Explain current uncommitted changes in one grouped overview, then explain a selected component, file, or block in detail on request.
+description: Explain uncommitted changes with a brief, concrete explanation per file, adding detail when needed or requested.
 ---
 
 # Explain
 
-Inspect the current uncommitted changes, including relevant new files, and enough surrounding code to understand them. Explain the changes; do not modify code or commit.
+Inspect the current uncommitted changes, including relevant new files, and enough surrounding code to understand them. Explain only; do not modify code or commit.
 
-Explain all changes in one response, grouped by responsibility and ordered by the flow from the user action or entry point. Give each group a clear heading, clickable file links, and a short explanation of what changed, why, and how it connects to the next group. Keep method-level detail out of this overview. Use a concrete example when helpful.
+Lead with one concrete sentence that answers the user's question. Say what the code actually reads, changes, calls, or returns. Use simple English and actual code names. Add detail only when needed to understand it. Do not fill a template or repeat the same point.
 
-Keep each group concise and easy to scan. Do not pause between groups or require the user to say "next." Skip test files for this walkthrough; this does not mean tests should be skipped during implementation.
+For a walkthrough of all changes:
 
-When the user points to a component or file, focus on that part: explain its job, what each method does, and how the methods connect in the flow. Link to the relevant code and use plain language. For a selected block, explain that block and the context needed to understand it. Do not repeat the full overview.
+- Cover the changed files in one response, ordered by runtime flow or the simplest logical order.
+- Give each file its own clickable link and one or two concrete sentences. Keep HTML, styles, and TypeScript or JavaScript separate, even within one component.
+- Explain what changed and how it works. Expand only where the logic needs it; do not list every method, input, output, or binding by default.
+- Skip test files for this walkthrough. This does not mean skipping tests during implementation.
+- Do not pause between files or require the user to say "next."
 
-If the changes have no runtime sequence, use the simplest logical order and briefly explain it. Do not invent reasons for changes that the code and conversation do not establish.
+When the user selects a file, method, or block, answer about that part directly. Explain individual methods when asked. Do not restart the full walkthrough or automatically explain every method in the file. Add a small example or code excerpt only when it makes the answer clearer.
+
+Be specific: instead of "manages task state," say "sends the edited title to the API, then updates the task in the store." Do not invent reasons for changes or mix uncertain review concerns into the explanation.

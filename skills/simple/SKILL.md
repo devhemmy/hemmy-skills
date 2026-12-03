@@ -1,16 +1,18 @@
 ---
 name: simple
-description: Build intuition for difficult code or app logic through a concrete problem, one example, and a short explanation tied to the actual code.
+description: Build intuition for difficult code or app logic with a brief, concrete explanation, using examples only when they help.
 ---
 
 # Simple
 
 Explain difficult code by helping the user discover why it works. Build intuition before technical detail. Explain only; do not change code unless asked.
 
+Use the problem, example, and code as optional teaching tools, not a required sequence. Start with the simplest concrete explanation. Add a story, analogy, or diagram only if it helps.
+
 - Inspect the relevant code and context before explaining its behavior.
-- Start with a concrete situation or puzzle the code addresses.
+- Use a concrete situation or puzzle when it helps explain the code.
 - Explore the obvious approach and where it falls short, when this helps. Do not invent an alternative or failure just to fit this structure.
-- Build the key idea using one concrete example.
+- Use one concrete example when the key idea needs it.
 - Connect that idea to the actual code. Link to relevant files and lines, and explain one file or block at a time.
 - Use plain language. Introduce technical terms and unfamiliar syntax only when needed.
 - Keep each response short and pause at a natural point for questions. Do not deliver every stage at once if that would be too much.
